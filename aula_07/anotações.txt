@@ -1,0 +1,39 @@
+Bootstrap é um framework de css, mas e necessario saber css
+
+*treinar
+estrutura basica de uma regra css
+regra 1 : primeiro seletor ( o que sera afetado pela regra)
+            {para dizer onde comeca
+                atributo : valor
+            }
+
+seletor pode ser geral * { } (usado para zerar configuracoes que ja vem)
+
+seletor para tags geral p{} 
+
+.class { } mais usado pois especifica qual classe sera afetada
+
+#id {} super especifico, menos usado pois afeta apenas 1 seletor
+
+Bootstrap nao tem nada especifico, mas pode ser sobrescrito por css puro
+
+DOcument object model (DOM) importante para css + javascript
+
+
+!important; quebra as prioridades de seletor, para garantir que a regra tera prioridade
+propriedades 
+box-sizing : border box e coment box
+background-color : fundo 
+margin : espaço externo, entende quadro direceos top, right(comum virar end), bottom, left(comum virar start)
+Padding : espaço interno, quando escreve 1 valor vai aplicar nos 4 lados 
+Display : block(padrao, ocupa todo espaço) flex roll que e padrao ou collum (deixa o tamanho necessario para o conteudo)
+Font-Family : trocar a fonte
+text-decoration : sublinhado
+font - weight : normal (retira o negrito)
+color - cor da fonte
+list-style : none (no one, nenhum)
+Gap - espacamento(entre elementos) desde que esteja aplicado flex
+
+
+
+
