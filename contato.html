@@ -2,75 +2,35 @@
 <html>
     <head>
         <title>HTML - Entra21</title>
+        <link rel="stylesheet" href="/assets/css/styles.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     </head>
 
     <body>
-        <header>
-            <h1><img src="https://cdn.sonicadigital.com.br/entra21/storage/settings/1/original-691cbe5cd50d1.png" alt="Entra21"></h1> 
+        <header class="main-header">
+
+            <h1><img src="https://cdn.sonicadigital.com.br/entra21/storage/settings/1/original-691cbe5cd50d1.png" alt="Entra21" height="100"></h1> 
             <nav>
                 <ul>
                     <li><a href="html.html">HTML</a></li>
                     <li><a href="css.html">CSS</a></li>
                     <li><a href="js.html">JS</a></li>
                     <li><a href="frontend_backend.html">Frontend X Backend</a></li>
-                    <li><a href="contato.html">Contato</a></li>
-
+                    <li><a href="contato.html"></a>Contato</li>
                 </ul>
             </nav>
         </header>
-        <main>
-        <h2>Contato</h2>
-        <p>Entre em contato com nosso time</p>
-            <form action="form.php" method="post" autocomplete="off">
-                <div>
-                    <label for="nome">Nome:</label>
-                    <input type="text" name="nome" id="nome">
-                </div>
-                <div>
-                    <label for="email">E-mail</label>
-                    <input type="email" name="email" id="email">
-                </div>
-                <div>
-                    <label for="telefone">Telefone</label>
-                    <input type="text" name="telefone" id="telefone">
-                </div>
-                <div>
-                    <label for="cidade">Cidade</label>
-                    <select name="cidade" id="cidade">
-                        <option>Selecione uma cidade</option>
-                        <option value="brusque">Brusque</option>  
-                        <option value="gaspar">Gaspar</option> 
-                        <option value="indaial">Indaial</option>
-                        <option value="itajai">Itajai</option>
-                        <option value="balneario_camburiu">Balneario Camburiu</option>
-                        <option value="rio_do_sul">Rio do Sul</option>
-                        <object data="timbo" type="">Timbó</object>
-                        <option value="blumenau">Blumenau</option>
-                    </select>
-                </div>
-                <div>
-                    <label for="tipo">Tipo:</label>
-                </div>
-                <div>
-                    <input type="radio" name="tipo" id="tipo_aluno" value="a">
-                    <label for="tipo_aluno">Aluno</label>
-                </div>
-                <div>
-                    <input type="radio" name="tipo" id="tipo_parceiro" value="p">
-                    <label for="tipo_parceiro">Parceiro</label>
-                </div>
-                <div>
-                    <label for="mensagem">Mensagem:</label>
-                    <textarea name="mensagem" id="mensagem" rows="3"></textarea>
-                </div>
-                <div>
-                    <input type="checkbox" name="termo_uso" id="termo_uso">
-                    <label for="termo_use">Aceito os termos de uso</label>
-                </div>
-                <div>
-                    <button type="submit">Enviar</button>
-                </div>
-            </form>
+        <main class="main-content">
+            <h2>HTML</h2>
+            <img src="/assets/img/html5.png" alt="HTML" height="100">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/5Hn58p-hYC0?si=4Z_eK2eA8XqBiWFz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <h3>O que é html?</h3>
+            <p>HTML é a sigla para HyperText Markup Language(Linguagem de Marcação de Hipertexto).</p>
+            <p>De forma simples: HTML é a base de qualquer página da web. Ele serve para esttuturar o conteudo de um site.</p>
         </main>
+        <footer>
+            <p>Entra21 é um programa de formação profissional gratuita do Estado de Santa Catarina</p>
+        </footer>
     </body>
 </html>
